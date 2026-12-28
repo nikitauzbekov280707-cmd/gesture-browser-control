@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 244" role="img" aria-labelledby="title">
+  <title id="title">Gesture Browser Control. Webcam hand landmarks mapped to desktop controls.</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#33505e"/>
+    </pattern>
+    <marker id="joint" markerWidth="4" markerHeight="4" refX="2" refY="2">
+      <circle cx="2" cy="2" r="1.6" fill="#baffcc"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="244" rx="18" fill="#101d2b"/>
+  <rect x="630" width="390" height="244" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="48" y="64" fill="#91f9c4" font-size="15" font-weight="700" letter-spacing="4">COMPUTER VISION</text>
+    <text x="45" y="137" fill="#f6fbff" font-size="49" font-weight="700" letter-spacing="-1.5">Gesture Browser Control</text>
+    <text x="48" y="186" fill="#b4c9df" font-size="21">Nine hand gestures for your webcam and desktop</text>
+  </g>
+  <g stroke-width="3" fill="none" stroke-linejoin="round">
+    <path stroke="#608ca9" d="M730 52V28H754 M906 28H930V52 M930 192V216H906 M754 216H730V192"/>
+    <path stroke="#57dfb2" marker-start="url(#joint)" marker-mid="url(#joint)" marker-end="url(#joint)"
+      d="M840 199L809 185 788 164 770 151 754 130 M840 199L808 126 800 95 796 73 792 56 M808 126L835 119 834 86 833 60 832 41 M835 119L859 124 865 93 869 73 872 56 M859 124L882 132 892 110 898 96 904 82 M882 132L840 199"/>
+    <circle cx="792" cy="56" r="12" stroke="#ffbd77"/>
+  </g>
+</svg>

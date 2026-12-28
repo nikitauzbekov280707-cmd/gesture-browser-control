@@ -1,0 +1,5 @@
+ultralytics==8.4.41
+mediapipe==0.10.35
+opencv-python==4.13.0.92
+PyAutoGUI==0.9.54
+Pillow==12.2.0
